@@ -25,3 +25,24 @@ def evaluate_model(model, test_dataset):
     sns.heatmap(cm, annot=True, fmt="d")
     plt.title("Confusion Matrix")
     plt.show()
+    
+
+def plot_training(history):
+    plt.figure()
+    plt.plot(history.history['accuracy'])
+    plt.plot(history.history['val_accuracy'])
+    plt.title('Model Accuracy')
+    plt.xlabel('Epoch')
+    plt.ylabel('Accuracy')
+    plt.legend(['Train', 'Validation'])
+    plt.show()
+
+    plt.figure()
+    plt.plot(history.history['loss'])
+    plt.plot(history.history['val_loss'])
+    plt.title('Model Loss')
+    plt.xlabel('Epoch')
+    plt.ylabel('Loss')
+    plt.legend(['Train', 'Validation'])
+    plt.show()
+
