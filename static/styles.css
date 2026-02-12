@@ -1,0 +1,145 @@
+/* -------------------- RESET -------------------- */
+#MainMenu {visibility: hidden;}
+footer {visibility: hidden;}
+header {visibility: hidden;}
+
+
+html, body, [class*="css"] {
+    font-family: 'Inter', 'Segoe UI', sans-serif;
+}
+
+/* -------------------- BACKGROUND -------------------- */
+.stApp {
+    background-color: #f3f5f9;
+}
+
+/* Center main content width */
+.block-container {
+    max-width: 1150px;
+    padding-top: 3rem;
+}
+
+/* -------------------- TITLE -------------------- */
+.main-title {
+    text-align: center;
+    font-size: 42px;
+    font-weight: 700;
+    color: #3c4b64;
+    margin-bottom: 5px;
+}
+
+.subtitle {
+    text-align: center;
+    font-size: 18px;
+    color: #7a869a;
+    margin-bottom: 45px;
+}
+
+/* -------------------- MAIN WHITE CARD -------------------- */
+
+
+/* Section title */
+.section-title {
+    font-size: 24px;
+    font-weight: 600;
+    color: #3c4b64;
+    margin-bottom: 20px;
+}
+
+/* -------------------- UPLOAD BOX -------------------- */
+div[data-testid="stFileUploader"] {
+    border: 2px dashed #b6c8e6;
+    padding: 40px;
+    border-radius: 18px;
+    background-color: #f6f9ff;
+    text-align: center;
+}
+
+/* Remove dark drop zone */
+div[data-testid="stFileUploaderDropzone"] {
+    background: transparent !important;
+    border: none !important;
+}
+
+/* Hide default label */
+div[data-testid="stFileUploader"] label {
+    display: none;
+}
+
+/* -------------------- IMAGE PREVIEW -------------------- */
+.uploaded-image {
+    border-radius: 15px;
+    margin-top: 20px;
+}
+
+/* -------------------- RESULT CARD -------------------- */
+.result-card {
+    background: #f8f9fc;
+    padding: 30px;
+    border-radius: 18px;
+    border: 1px solid #e2e8f0;
+}
+
+/* Diagnosis text */
+.diagnosis {
+    font-size: 22px;
+    font-weight: 600;
+}
+
+.diagnosis span {
+    color: #e53935;
+    font-weight: 700;
+}
+
+/* Confidence text */
+.confidence {
+    font-size: 18px;
+    margin-top: 10px;
+    color: #4a5568;
+}
+
+/* Risk */
+.risk {
+    margin-top: 10px;
+    font-size: 18px;
+    font-weight: 600;
+    color: #e53935;
+}
+
+/* -------------------- PROBABILITY BAR -------------------- */
+.prob-wrapper {
+    margin-top: 20px;
+    background: #eef1f7;
+    padding: 20px;
+    border-radius: 15px;
+}
+
+.prob-bar {
+    height: 12px;
+    border-radius: 10px;
+    background: linear-gradient(
+        90deg,
+        #5aa9e6 0%,
+        #8ecf9e 30%,
+        #f6c667 55%,
+        #f97c3c 75%,
+        #e53935 100%
+    );
+    position: relative;
+}
+
+.prob-labels {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 8px;
+    font-size: 14px;
+    color: #7a869a;
+}
+
+/* Footer */
+.disclaimer {
+    text-align: center;
+    margin-top: 40px;
+    font-size: 14px;
+    color: #94a3b8;
+}
